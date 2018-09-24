@@ -1,1 +1,7 @@
-Welcome to the coding wiki!
+Olá crianças !!
+
+Sejam bem vindas à nossa página sobre tecnologia. Aqui vocês encontrarão todas as informações para construirem suas ideias como makers.
+
+Façam bom proveito e procurem interagir conosco para melhorarmos cada vez mais a qualidade de nossas informações.
+
+Abraço !!
