@@ -1,1 +1,0 @@
-Componentes eletrônicos são essenciais para a compreensão do funcionamento da placa Arduíno.
