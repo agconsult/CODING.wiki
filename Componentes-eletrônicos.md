@@ -5,13 +5,16 @@ Será necessário que você compre, também, alguns componentes eletrônicos ini
 * Protoboard
 * Jumper´s
 
-LED´S
+ 
 ![LED´s](https://prtimes.jp/i/11467/3/resize/d11467-3-385946-0.jpg)
 
-BUZZER´S
- https://www.solucoesindustriais.com.br/images/produtos/imagens_10301/p_buzzer-preco-14.jpg
 
-PROTOBOARD
+ https://www.logismarket.ind.br/ip/microelectron-digilectron-buzzer-piezoeletricos-st-25v-974648-FGR.jpg
+
+
+  
+
+ 
          
  
 
