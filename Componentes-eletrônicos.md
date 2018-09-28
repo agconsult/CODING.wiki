@@ -5,7 +5,7 @@ Será necessário que você compre, também, alguns componentes eletrônicos ini
 * Protoboard
 * Jumper´s
 
-Caso não queira investir na compra dessas componentes acesse o site *www.tinker.com* e terá acesso a esses componentes virtualmente através do seu simulador de circuitos eletrônicos. 
+Caso não queira investir na compra desses componentes acesse este [site] e terá acesso a esses componentes virtualmente através do seu simulador de circuitos eletrônicos. Para isso você deve se cadastrar no referido site.
 
  
 
